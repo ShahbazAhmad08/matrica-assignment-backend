@@ -1,0 +1,58 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build output
+/build
+/dist
+/.next
+/out
+/.cache
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs
+logs
+*.log
+log.txt
+
+# Backend generated files
+backend/generated/
+backend/templates/*.docx
+
+# Uploaded or temporary files
+uploads/
+temp/
+tmp/
+
+# Lock files (optional — ignore if using a single package manager)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Coverage and test results
+coverage/
+*.lcov
+
+# React app specific
+*.local
+.env.development
+.env.production
+.env.test
+
+
